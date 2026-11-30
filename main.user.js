@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Japeal Toolbox
 // @namespace    http://tampermonkey.net/
-// @version      3.0
+// @version      3.1
 // @description  Dragon Ball Fusion Generator Toolbox
 // @author       Ciber
 // @match        https://japeal.com/dbfg/
@@ -14,8 +14,8 @@ const toolUrl = "https://github.com/w3bOs/DBFG";
 function JPv3() {
 
     // Title Change
-    document.getElementsByClassName("ht-site-title")[0].firstChild.innerHTML = toolTitle;
-    document.getElementsByClassName("ht-site-title")[0].firstChild.href = toolUrl;
+    document.getElementsByClassName("japeal-header-inner")[0].firstChild.innerHTML = toolTitle;
+    document.getElementsByClassName("japeal-header-inner")[0].firstChild.href = toolUrl;
 
     // VIP Activation :P
     window.VIPstatus = "Y";
